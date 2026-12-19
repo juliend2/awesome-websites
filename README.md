@@ -50,6 +50,7 @@ Databases
 * https://programminglanguages.co 
 * https://www.productchart.com/
 * https://507movements.com/ Book on mechanical movements, with animation for many of them.
+* https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data Open CC-BY-4.0 dataset of Japanese tea brewing ratios, cultivars, and caffeine/L-theanine benchmarks compiled from MAFF, MEXT, and USDA sources.
 
 Rules
 -----
